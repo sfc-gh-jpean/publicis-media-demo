@@ -1,0 +1,31 @@
+CLIENT_ID,CLIENT_NAME,INDUSTRY,REGION,COUNTRY,ANNUAL_MEDIA_SPEND_USD,CONTRACT_START_DATE,CONTRACT_END_DATE,ACCOUNT_MANAGER,AGENCY_BRAND,CLIENT_TIER,STATUS,CREATED_AT
+CLI00001,Procter & Gamble,Retail,Asia Pacific,China,67792369.00,2022-11-15,2027-09-28,Emma Williams,Publicis Media Exchange,Silver,ACTIVE,2025-12-01 05:28:53.646
+CLI00002,Coca-Cola,Financial Services,Asia Pacific,Japan,85140793.00,2023-06-06,2027-01-10,Maria Johnson,Starcom,Platinum,ACTIVE,2025-12-01 05:28:53.646
+CLI00003,Samsung,E-commerce,North America,Canada,61318502.00,2022-08-03,2027-05-31,Maria Jones,Digitas,Platinum,ACTIVE,2025-12-01 05:28:53.646
+CLI00004,Walmart,Entertainment,Europe,United Kingdom,38459226.00,2021-09-07,2027-04-18,Maria Johnson,Zenith,Gold,ACTIVE,2025-12-01 05:28:53.646
+CLI00005,Nestlé,Financial Services,Asia Pacific,China,77685585.00,2024-09-11,2027-11-12,Maria Williams,Blue 449,Gold,ACTIVE,2025-12-01 05:28:53.646
+CLI00006,L'Oréal,Travel & Tourism,Asia Pacific,Australia,66483398.00,2024-11-22,2027-02-02,Sarah Jones,Zenith,Silver,ACTIVE,2025-12-01 05:28:53.646
+CLI00007,Toyota,Travel & Tourism,Latin America,Brazil,27327323.00,2023-08-27,2027-02-15,Maria Jones,Zenith,Silver,ACTIVE,2025-12-01 05:28:53.646
+CLI00008,McDonald's,Healthcare,North America,Canada,82868129.00,2022-12-24,2027-09-12,John Johnson,Blue 449,Gold,ACTIVE,2025-12-01 05:28:53.646
+CLI00009,Unilever,Entertainment,North America,United States,86677933.00,2021-02-07,2027-05-23,Maria Smith,Digitas,Gold,ACTIVE,2025-12-01 05:28:53.646
+CLI00010,PepsiCo,Technology,Europe,France,67619056.00,2022-02-25,2027-10-16,John Williams,Blue 449,Gold,ACTIVE,2025-12-01 05:28:53.646
+CLI00011,Nike,Automotive,North America,Canada,7715591.00,2022-07-07,2027-06-14,John Brown,Blue 449,Platinum,ACTIVE,2025-12-01 05:28:53.646
+CLI00012,Amazon,Entertainment,Asia Pacific,Japan,33258256.00,2021-11-28,2027-01-15,David Johnson,Publicis Media Exchange,Gold,ACTIVE,2025-12-01 05:28:53.646
+CLI00013,Apple,Technology,Asia Pacific,Australia,22204383.00,2024-11-29,2027-09-25,David Smith,Starcom,Silver,ACTIVE,2025-12-01 05:28:53.646
+CLI00014,Microsoft,Entertainment,North America,Canada,18095285.00,2023-04-04,2027-08-30,John Jones,Blue 449,Platinum,ACTIVE,2025-12-01 05:28:53.646
+CLI00015,Google,Retail,North America,United States,74783377.00,2023-01-18,2027-01-01,John Smith,Performics,Silver,ACTIVE,2025-12-01 05:28:53.646
+CLI00016,Visa,Travel & Tourism,Europe,United Kingdom,9742851.00,2022-06-01,2027-02-23,Sarah Johnson,Starcom,Platinum,ACTIVE,2025-12-01 05:28:53.646
+CLI00017,Mastercard,Fashion,Asia Pacific,India,41162944.00,2024-09-20,2027-10-01,David Smith,Blue 449,Gold,ACTIVE,2025-12-01 05:28:53.646
+CLI00018,American Express,Fashion,Europe,France,91461022.00,2024-07-24,2026-12-22,John Williams,Spark Foundry,Silver,ACTIVE,2025-12-01 05:28:53.646
+CLI00019,JPMorgan Chase,Fashion,Europe,Germany,37249397.00,2020-12-06,2027-11-10,John Williams,Publicis Media Exchange,Platinum,ACTIVE,2025-12-01 05:28:53.646
+CLI00020,BMW,Technology,Europe,Germany,68995191.00,2021-12-04,2027-07-18,Maria Brown,Spark Foundry,Silver,ACTIVE,2025-12-01 05:28:53.646
+CLI00021,Mercedes-Benz,Automotive,Asia Pacific,India,59756514.00,2022-03-17,2027-10-29,David Smith,Starcom,Gold,ACTIVE,2025-12-01 05:28:53.646
+CLI00022,Volkswagen,Entertainment,North America,Canada,58990959.00,2021-04-09,2027-11-15,Sarah Johnson,Zenith,Gold,ACTIVE,2025-12-01 05:28:53.646
+CLI00023,Ford,Automotive,North America,Canada,32003597.00,2022-07-15,2027-10-12,Maria Jones,Spark Foundry,Silver,ACTIVE,2025-12-01 05:28:53.646
+CLI00024,General Motors,Telecommunications,Asia Pacific,Australia,45158360.00,2022-10-13,2027-10-10,Sarah Johnson,Zenith,Gold,ACTIVE,2025-12-01 05:28:53.646
+CLI00025,Disney,Telecommunications,Latin America,Brazil,79465973.00,2024-03-15,2027-10-05,John Smith,Blue 449,Gold,ACTIVE,2025-12-01 05:28:53.646
+CLI00026,Netflix,Financial Services,North America,United States,41363375.00,2022-07-09,2027-08-09,John Brown,Spark Foundry,Gold,ACTIVE,2025-12-01 05:28:53.646
+CLI00027,Warner Bros,Automotive,Europe,Germany,22395056.00,2022-11-03,2027-09-18,David Johnson,Zenith,Platinum,ACTIVE,2025-12-01 05:28:53.646
+CLI00028,Sony,Consumer Goods,Latin America,Brazil,95756760.00,2021-03-07,2027-06-23,Emma Williams,Starcom,Gold,ACTIVE,2025-12-01 05:28:53.646
+CLI00029,Universal,Financial Services,Asia Pacific,China,82432530.00,2021-05-07,2027-01-20,Sarah Smith,Spark Foundry,Gold,ACTIVE,2025-12-01 05:28:53.646
+CLI00030,Pfizer,Telecommunications,North America,Canada,50077421.00,2023-02-03,2027-10-09,John Brown,Digitas,Gold,ACTIVE,2025-12-01 05:28:53.646

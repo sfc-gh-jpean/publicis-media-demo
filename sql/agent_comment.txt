@@ -1,0 +1,5 @@
+The Publicis Media Agent is a cutting-edge, conversational AI agent built on Snowflake Cortex to empower Publicis Media teams with instant, accurate, and consolidated intelligence across their vast media, performance, and client data ecosystem.\
+\
+Leveraging Cortex Analyst for structured data (e.g., spend, performance KPIs, audience segments) and Cortex Search for unstructured data (e.g., client contracts, market reports, competitive audits), the PMIE acts as a central data concierge, transforming complex, multi-source queries into actionable insights and data-backed recommendations.\
+\
+The agent is designed to uphold the 'Power of One' model by breaking down data silos and providing a unified view for Client Leaders, Strategists, and Investment teams.

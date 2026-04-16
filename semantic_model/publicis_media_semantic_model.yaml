@@ -1,0 +1,269 @@
+name: publicis_media_analytics
+description: Publicis Media advertising and media analytics model for campaign performance,
+  audience insights, and revenue attribution
+tables:
+- name: clients
+  description: Client information and account details
+  base_table: PUBLICIS_MEDIA_DEMO.MEDIA_ANALYTICS.CLIENTS
+  dimensions:
+  - name: client_id
+    synonyms:
+    - client
+    - account
+    description: Unique client identifier
+    expr: CLIENT_ID
+    data_type: TEXT
+    unique: true
+  - name: client_name
+    synonyms:
+    - client
+    - brand
+    - advertiser
+    description: Client or brand name
+    expr: CLIENT_NAME
+    data_type: TEXT
+  - name: industry
+    synonyms:
+    - sector
+    - vertical
+    description: Client industry or business sector
+    expr: INDUSTRY
+    data_type: TEXT
+  - name: region
+    synonyms:
+    - geographic region
+    - market region
+    description: Geographic region
+    expr: REGION
+    data_type: TEXT
+  - name: agency_brand
+    synonyms:
+    - agency
+    - media agency
+    description: Publicis Media agency brand
+    expr: AGENCY_BRAND
+    data_type: TEXT
+  measures:
+  - name: total_clients
+    synonyms:
+    - client count
+    - number of clients
+    description: Total number of clients
+    expr: COUNT(*)
+    data_type: NUMBER
+  - name: total_annual_spend
+    synonyms:
+    - annual media spend
+    - yearly budget
+    description: Total annual media spend across all clients
+    expr: SUM(ANNUAL_MEDIA_SPEND_USD)
+    data_type: NUMBER
+- name: campaigns
+  description: Advertising campaigns and their details
+  base_table: PUBLICIS_MEDIA_DEMO.MEDIA_ANALYTICS.CAMPAIGNS
+  dimensions:
+  - name: campaign_id
+    synonyms:
+    - campaign
+    description: Unique campaign identifier
+    expr: CAMPAIGN_ID
+    data_type: TEXT
+    unique: true
+  - name: campaign_name
+    synonyms:
+    - campaign
+    - campaign title
+    description: Campaign name or title
+    expr: CAMPAIGN_NAME
+    data_type: TEXT
+  - name: campaign_objective
+    synonyms:
+    - objective
+    - goal
+    description: Campaign objective or goal
+    expr: CAMPAIGN_OBJECTIVE
+    data_type: TEXT
+  - name: start_date
+    synonyms:
+    - launch date
+    - start
+    description: Campaign start date
+    expr: START_DATE
+    data_type: DATE
+  - name: campaign_type
+    synonyms:
+    - type
+    description: Campaign type (Brand, Performance, Hybrid)
+    expr: CAMPAIGN_TYPE
+    data_type: TEXT
+  measures:
+  - name: total_campaigns
+    synonyms:
+    - campaign count
+    - number of campaigns
+    description: Total number of campaigns
+    expr: COUNT(*)
+    data_type: NUMBER
+  - name: total_budget
+    synonyms:
+    - budget
+    - spend
+    - investment
+    description: Total campaign budget in USD
+    expr: SUM(TOTAL_BUDGET_USD)
+    data_type: NUMBER
+- name: media_placements
+  description: Media placements across channels and platforms
+  base_table: PUBLICIS_MEDIA_DEMO.MEDIA_ANALYTICS.MEDIA_PLACEMENTS
+  dimensions:
+  - name: placement_id
+    synonyms:
+    - placement
+    description: Unique placement identifier
+    expr: PLACEMENT_ID
+    data_type: TEXT
+    unique: true
+  - name: media_channel
+    synonyms:
+    - channel
+    - media type
+    description: Media channel (Digital Display, Social, Video, etc.)
+    expr: MEDIA_CHANNEL
+    data_type: TEXT
+  - name: platform
+    synonyms:
+    - ad platform
+    - publisher
+    description: Advertising platform or publisher
+    expr: PLATFORM
+    data_type: TEXT
+  measures:
+  - name: total_impressions
+    synonyms:
+    - impressions
+    - views
+    - reach
+    description: Total impressions delivered
+    expr: SUM(IMPRESSIONS_DELIVERED)
+    data_type: NUMBER
+  - name: total_clicks
+    synonyms:
+    - clicks
+    - click count
+    description: Total clicks
+    expr: SUM(CLICKS)
+    data_type: NUMBER
+  - name: total_conversions
+    synonyms:
+    - conversions
+    - actions
+    description: Total conversions
+    expr: SUM(CONVERSIONS)
+    data_type: NUMBER
+  - name: click_through_rate
+    synonyms:
+    - CTR
+    - click rate
+    description: Click-through rate as percentage
+    expr: CASE WHEN SUM(IMPRESSIONS_DELIVERED) > 0 THEN (SUM(CLICKS)::DECIMAL / SUM(IMPRESSIONS_DELIVERED))
+      * 100 ELSE 0 END
+    data_type: NUMBER
+  - name: total_spend
+    synonyms:
+    - spend
+    - cost
+    - budget used
+    description: Total spend in USD
+    expr: SUM(BUDGET_USD)
+    data_type: NUMBER
+- name: daily_performance
+  description: Daily performance metrics for media placements
+  base_table: PUBLICIS_MEDIA_DEMO.MEDIA_ANALYTICS.DAILY_PERFORMANCE
+  dimensions:
+  - name: date_recorded
+    synonyms:
+    - date
+    - day
+    description: Date of performance data
+    expr: DATE_RECORDED
+    data_type: DATE
+  measures:
+  - name: avg_cpm
+    synonyms:
+    - CPM
+    - cost per thousand
+    description: Average cost per thousand impressions
+    expr: AVG(CPM_USD)
+    data_type: NUMBER
+  - name: avg_cpc
+    synonyms:
+    - CPC
+    - cost per click
+    description: Average cost per click
+    expr: AVG(CPC_USD)
+    data_type: NUMBER
+  - name: avg_cpa
+    synonyms:
+    - CPA
+    - cost per acquisition
+    description: Average cost per acquisition
+    expr: AVG(CPA_USD)
+    data_type: NUMBER
+- name: revenue_impact
+  description: Revenue attribution and business impact
+  base_table: PUBLICIS_MEDIA_DEMO.MEDIA_ANALYTICS.REVENUE_IMPACT
+  dimensions:
+  - name: date_recorded
+    synonyms:
+    - date
+    - day
+    description: Date of revenue data
+    expr: DATE_RECORDED
+    data_type: DATE
+  measures:
+  - name: total_revenue
+    synonyms:
+    - revenue
+    - sales
+    description: Total attributed revenue in USD
+    expr: SUM(ATTRIBUTED_REVENUE_USD)
+    data_type: NUMBER
+  - name: avg_roas
+    synonyms:
+    - ROAS
+    - return on ad spend
+    description: Average return on ad spend
+    expr: AVG(ROAS)
+    data_type: NUMBER
+  - name: total_store_visits
+    synonyms:
+    - store visits
+    - foot traffic
+    description: Total store visits driven by campaigns
+    expr: SUM(STORE_VISITS)
+    data_type: NUMBER
+relationships:
+- name: clients_to_campaigns
+  left_table: clients
+  right_table: campaigns
+  join_type: left_outer
+  relationship_type: one_to_many
+  join_condition: clients.client_id = campaigns.client_id
+- name: campaigns_to_placements
+  left_table: campaigns
+  right_table: media_placements
+  join_type: left_outer
+  relationship_type: one_to_many
+  join_condition: campaigns.campaign_id = media_placements.campaign_id
+- name: placements_to_daily_performance
+  left_table: media_placements
+  right_table: daily_performance
+  join_type: left_outer
+  relationship_type: one_to_many
+  join_condition: media_placements.placement_id = daily_performance.placement_id
+- name: campaigns_to_revenue
+  left_table: campaigns
+  right_table: revenue_impact
+  join_type: left_outer
+  relationship_type: one_to_many
+  join_condition: campaigns.campaign_id = revenue_impact.campaign_id
